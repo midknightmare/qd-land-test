@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "linear": { "workspace": "Quordinator", "team": "QD" },
+  "vcs": "git",
+  "git": { "main": "dev", "push": true, "protected": ["main"] },
+  "check": "node -e \"process.exit(0)\"",
+  "land": { "mode": "pr", "integrationBranch": "dev", "checksTimeoutMinutes": 4 }
+}
