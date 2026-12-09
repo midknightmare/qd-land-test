@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "linear": { "workspace": "Quordinator", "team": "QD" },
+  "linear": {
+    "workspace": "Quordinator",
+    "team": "QD"
+  },
   "vcs": "git",
-  "git": { "main": "dev", "push": true, "protected": ["main"] },
+  "git": {
+    "main": "live-byhand-261209053645tmx4",
+    "push": true,
+    "protected": [
+      "main"
+    ]
+  },
   "check": "node -e \"process.exit(0)\"",
-  "land": { "mode": "pr", "integrationBranch": "dev", "checksTimeoutMinutes": 4 }
+  "land": {
+    "mode": "pr",
+    "integrationBranch": "live-byhand-261209053645tmx4",
+    "checksTimeoutMinutes": 4
+  }
 }
